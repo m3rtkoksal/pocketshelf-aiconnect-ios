@@ -1,0 +1,77 @@
+:root {
+  --aic-ground: #f6f1e8;
+  --aic-ink: #2b2118;
+  --aic-muted: #6d5c4d;
+  --aic-accent: #734628;
+  --aic-border: #e0d3c2;
+  --aic-radius: 16px;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--aic-ground);
+  color: var(--aic-ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, ui-serif, serif;
+}
+
+main {
+  display: grid;
+  gap: 16px;
+  padding: 16px 16px 32px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+p {
+  margin: 0;
+  color: var(--aic-muted);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.handoff {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--aic-border);
+  border-radius: var(--aic-radius);
+  background: #fffaf3;
+}
+
+.handoff h2 {
+  margin: 0;
+  font-size: 15px;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.handoff-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.handoff a {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  color: var(--aic-accent);
+}
+
+#bridge-status {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 13px;
+}
+
+aiconnect-chat {
+  --aic-inline-height: 560px;
+}

@@ -1,0 +1,431 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		AF60D799CBC3DF7DE446F737 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AppModel.swift; sourceTree = SOURCE_ROOT; };
+		13CB303CB749C1F9BA8AF5B6 /* PocketShelfApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/PocketShelfApp.swift; sourceTree = SOURCE_ROOT; };
+		52C615E0CEFF84029A1F703E /* AIConnectWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge/AIConnectWebView.swift; sourceTree = SOURCE_ROOT; };
+		80DF6D261955BF13C5E46EDA /* BridgeDispatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge/BridgeDispatcher.swift; sourceTree = SOURCE_ROOT; };
+		06FF24010E546DB4B53D0233 /* BridgeLogEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge/BridgeLogEntry.swift; sourceTree = SOURCE_ROOT; };
+		97CE8E2422E2C4986ED7DA38 /* BridgePayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge/BridgePayload.swift; sourceTree = SOURCE_ROOT; };
+		BD6CDE1976DA3396907458E1 /* HandoffRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge/HandoffRouter.swift; sourceTree = SOURCE_ROOT; };
+		856808B518EE33BA337652AD /* LocalWebServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge/LocalWebServer.swift; sourceTree = SOURCE_ROOT; };
+		F3FBDFD013BCA7551E5C17D1 /* MCPToolCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge/MCPToolCatalog.swift; sourceTree = SOURCE_ROOT; };
+		F8A6B381E308CC2CC143CA48 /* ScriptMessageBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge/ScriptMessageBridge.swift; sourceTree = SOURCE_ROOT; };
+		C5C06DA2516976054B839A13 /* SampleShelf.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/SampleShelf.swift; sourceTree = SOURCE_ROOT; };
+		8AEB3EA85FCE049C0D604D7C /* ShelfItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ShelfItem.swift; sourceTree = SOURCE_ROOT; };
+		D154E83B6D16D647E6309719 /* ShelfStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ShelfStore.swift; sourceTree = SOURCE_ROOT; };
+		BE49A0C8850914854EAB682F /* BridgeDispatcherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/PocketShelfCoreTests/BridgeDispatcherTests.swift; sourceTree = SOURCE_ROOT; };
+		A5E94BB1B41C23F72D1A34BB /* HandoffRouterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/PocketShelfCoreTests/HandoffRouterTests.swift; sourceTree = SOURCE_ROOT; };
+		CA3F1C60D1094A2E1FF0DCB3 /* ShelfStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/PocketShelfCoreTests/ShelfStoreTests.swift; sourceTree = SOURCE_ROOT; };
+		8FDBF09C42A06CDB8D676072 /* AIConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AIConnectView.swift; sourceTree = SOURCE_ROOT; };
+		EB2822318D05C1ABE3C4FB20 /* AddItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AddItemView.swift; sourceTree = SOURCE_ROOT; };
+		B71086DBF3551BF39424386A /* BridgeLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/BridgeLogView.swift; sourceTree = SOURCE_ROOT; };
+		73C7AADD99D43C31F7684CD9 /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ItemDetailView.swift; sourceTree = SOURCE_ROOT; };
+		C1266015D55A7BF9D3DBA5F5 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/RootTabView.swift; sourceTree = SOURCE_ROOT; };
+		361D95593D8426E3A49E20E8 /* ShelfListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ShelfListView.swift; sourceTree = SOURCE_ROOT; };
+		4FC18BE78CBD110735400ABC /* Web */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Web; sourceTree = SOURCE_ROOT; };
+		B2B4367B873474FE1C68712A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = PocketShelf/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		C098EA0D39C96A4201DF5255 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PocketShelf/Info.plist; sourceTree = SOURCE_ROOT; };
+		89B0882076F7A671D0B8842A /* PocketShelf.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PocketShelf.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E30D65D56283BC560828B65A /* PocketShelfTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PocketShelfTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2FA643CED451871E63906A1 /* PocketShelfApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13CB303CB749C1F9BA8AF5B6 /* PocketShelfApp.swift */; };
+		7265ECAA84DEBDCD6A3E5E23 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF60D799CBC3DF7DE446F737 /* AppModel.swift */; };
+		2BBC2D55659F58C6411F9E34 /* ShelfItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AEB3EA85FCE049C0D604D7C /* ShelfItem.swift */; };
+		96A66477C4FA3AA7D068A64B /* SampleShelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C06DA2516976054B839A13 /* SampleShelf.swift */; };
+		4C607DD956BBC7A4F8A7F555 /* ShelfStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D154E83B6D16D647E6309719 /* ShelfStore.swift */; };
+		D2BDEF6C4FCF6F8B542D4C61 /* HandoffRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD6CDE1976DA3396907458E1 /* HandoffRouter.swift */; };
+		D6D2CBC55F5D19B74170C453 /* BridgePayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97CE8E2422E2C4986ED7DA38 /* BridgePayload.swift */; };
+		8555F96CAD842A2AC04F5CD9 /* BridgeDispatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80DF6D261955BF13C5E46EDA /* BridgeDispatcher.swift */; };
+		96AD76E2780DC6E3811EEA34 /* BridgeLogEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06FF24010E546DB4B53D0233 /* BridgeLogEntry.swift */; };
+		3C92E196A427DBE5C1B072B7 /* MCPToolCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3FBDFD013BCA7551E5C17D1 /* MCPToolCatalog.swift */; };
+		CFC560F3A6197FB8A71B2EE1 /* LocalWebServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 856808B518EE33BA337652AD /* LocalWebServer.swift */; };
+		695AFD281BAE984E68C8E496 /* AIConnectWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C615E0CEFF84029A1F703E /* AIConnectWebView.swift */; };
+		379BB2F27D2ECD2004DB98CF /* ScriptMessageBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A6B381E308CC2CC143CA48 /* ScriptMessageBridge.swift */; };
+		67A99AC2D2B5980722C89B5D /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1266015D55A7BF9D3DBA5F5 /* RootTabView.swift */; };
+		B82AC736B0A44EA299360FE3 /* ShelfListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 361D95593D8426E3A49E20E8 /* ShelfListView.swift */; };
+		E296D9B43DB52B6CB2488F22 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73C7AADD99D43C31F7684CD9 /* ItemDetailView.swift */; };
+		1DE8E8073CF844BC3608F8E9 /* AddItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB2822318D05C1ABE3C4FB20 /* AddItemView.swift */; };
+		663F5ED78D1B37A444645ADE /* AIConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FDBF09C42A06CDB8D676072 /* AIConnectView.swift */; };
+		38CF5BB07C6FE9F41DCF1E5E /* BridgeLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B71086DBF3551BF39424386A /* BridgeLogView.swift */; };
+		DA9BD6FAC8C905F74A759856 /* HandoffRouterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E94BB1B41C23F72D1A34BB /* HandoffRouterTests.swift */; };
+		7EBEA556CBD7D3285BE903C0 /* BridgeDispatcherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE49A0C8850914854EAB682F /* BridgeDispatcherTests.swift */; };
+		20B25C90393A94F838C065DB /* ShelfStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA3F1C60D1094A2E1FF0DCB3 /* ShelfStoreTests.swift */; };
+		EA3A93492C8B7FD4425F599F /* ShelfItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AEB3EA85FCE049C0D604D7C /* ShelfItem.swift */; };
+		1FE3A84D0CA16EE093CF581C /* SampleShelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C06DA2516976054B839A13 /* SampleShelf.swift */; };
+		0ACE5A2BB3B8A2EADB45D360 /* ShelfStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D154E83B6D16D647E6309719 /* ShelfStore.swift */; };
+		FF1170BBA6CDF332343073F3 /* HandoffRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD6CDE1976DA3396907458E1 /* HandoffRouter.swift */; };
+		0ECA15D5A8C0DEAD3D818B50 /* BridgePayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97CE8E2422E2C4986ED7DA38 /* BridgePayload.swift */; };
+		6F901AD418F46D7C04C10C34 /* BridgeDispatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80DF6D261955BF13C5E46EDA /* BridgeDispatcher.swift */; };
+		568E9F5053CA5C0F35C2525D /* BridgeLogEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06FF24010E546DB4B53D0233 /* BridgeLogEntry.swift */; };
+		1BF95387D928EBF218F2108D /* MCPToolCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3FBDFD013BCA7551E5C17D1 /* MCPToolCatalog.swift */; };
+		73ECC0C5ADD693AD5B4D3259 /* Web in Resources */ = {isa = PBXBuildFile; fileRef = 4FC18BE78CBD110735400ABC /* Web */; };
+		A0ADEE088958E2AB2D38C4B2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2B4367B873474FE1C68712A /* Assets.xcassets */; };
+		1C48CE29E4E135EE62951B22 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				13CB303CB749C1F9BA8AF5B6 /* PocketShelfApp.swift */,
+				AF60D799CBC3DF7DE446F737 /* AppModel.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		BF657CFE8769AAE6C0570C29 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8AEB3EA85FCE049C0D604D7C /* ShelfItem.swift */,
+				C5C06DA2516976054B839A13 /* SampleShelf.swift */,
+				D154E83B6D16D647E6309719 /* ShelfStore.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		05E1B6709B573B6A023CF54D /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				BD6CDE1976DA3396907458E1 /* HandoffRouter.swift */,
+				97CE8E2422E2C4986ED7DA38 /* BridgePayload.swift */,
+				80DF6D261955BF13C5E46EDA /* BridgeDispatcher.swift */,
+				06FF24010E546DB4B53D0233 /* BridgeLogEntry.swift */,
+				F3FBDFD013BCA7551E5C17D1 /* MCPToolCatalog.swift */,
+				856808B518EE33BA337652AD /* LocalWebServer.swift */,
+				52C615E0CEFF84029A1F703E /* AIConnectWebView.swift */,
+				F8A6B381E308CC2CC143CA48 /* ScriptMessageBridge.swift */,
+			);
+			name = Bridge;
+			sourceTree = "<group>";
+		};
+		58492F208780FA5EF3807E8F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C1266015D55A7BF9D3DBA5F5 /* RootTabView.swift */,
+				361D95593D8426E3A49E20E8 /* ShelfListView.swift */,
+				73C7AADD99D43C31F7684CD9 /* ItemDetailView.swift */,
+				EB2822318D05C1ABE3C4FB20 /* AddItemView.swift */,
+				8FDBF09C42A06CDB8D676072 /* AIConnectView.swift */,
+				B71086DBF3551BF39424386A /* BridgeLogView.swift */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		156052F04525D0F710673CF0 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A5E94BB1B41C23F72D1A34BB /* HandoffRouterTests.swift */,
+				BE49A0C8850914854EAB682F /* BridgeDispatcherTests.swift */,
+				CA3F1C60D1094A2E1FF0DCB3 /* ShelfStoreTests.swift */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+		55B34E0A9C7F528A19263F79 /* PocketShelfResources */ = {
+			isa = PBXGroup;
+			children = (
+				4FC18BE78CBD110735400ABC /* Web */,
+				B2B4367B873474FE1C68712A /* Assets.xcassets */,
+				C098EA0D39C96A4201DF5255 /* Info.plist */,
+			);
+			name = PocketShelfResources;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				89B0882076F7A671D0B8842A /* PocketShelf.app */,
+				E30D65D56283BC560828B65A /* PocketShelfTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DF891E785808226D241F246E = {
+			isa = PBXGroup;
+			children = (
+				1C48CE29E4E135EE62951B22 /* App */,
+				BF657CFE8769AAE6C0570C29 /* Models */,
+				05E1B6709B573B6A023CF54D /* Bridge */,
+				58492F208780FA5EF3807E8F /* Views */,
+				156052F04525D0F710673CF0 /* Tests */,
+				55B34E0A9C7F528A19263F79 /* PocketShelfResources */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2FA643CED451871E63906A1 /* PocketShelfApp.swift in Sources */,
+				7265ECAA84DEBDCD6A3E5E23 /* AppModel.swift in Sources */,
+				2BBC2D55659F58C6411F9E34 /* ShelfItem.swift in Sources */,
+				96A66477C4FA3AA7D068A64B /* SampleShelf.swift in Sources */,
+				4C607DD956BBC7A4F8A7F555 /* ShelfStore.swift in Sources */,
+				D2BDEF6C4FCF6F8B542D4C61 /* HandoffRouter.swift in Sources */,
+				D6D2CBC55F5D19B74170C453 /* BridgePayload.swift in Sources */,
+				8555F96CAD842A2AC04F5CD9 /* BridgeDispatcher.swift in Sources */,
+				96AD76E2780DC6E3811EEA34 /* BridgeLogEntry.swift in Sources */,
+				3C92E196A427DBE5C1B072B7 /* MCPToolCatalog.swift in Sources */,
+				CFC560F3A6197FB8A71B2EE1 /* LocalWebServer.swift in Sources */,
+				695AFD281BAE984E68C8E496 /* AIConnectWebView.swift in Sources */,
+				379BB2F27D2ECD2004DB98CF /* ScriptMessageBridge.swift in Sources */,
+				67A99AC2D2B5980722C89B5D /* RootTabView.swift in Sources */,
+				B82AC736B0A44EA299360FE3 /* ShelfListView.swift in Sources */,
+				E296D9B43DB52B6CB2488F22 /* ItemDetailView.swift in Sources */,
+				1DE8E8073CF844BC3608F8E9 /* AddItemView.swift in Sources */,
+				663F5ED78D1B37A444645ADE /* AIConnectView.swift in Sources */,
+				38CF5BB07C6FE9F41DCF1E5E /* BridgeLogView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6F43314D0693B2B792DAE17 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA9BD6FAC8C905F74A759856 /* HandoffRouterTests.swift in Sources */,
+				7EBEA556CBD7D3285BE903C0 /* BridgeDispatcherTests.swift in Sources */,
+				20B25C90393A94F838C065DB /* ShelfStoreTests.swift in Sources */,
+				EA3A93492C8B7FD4425F599F /* ShelfItem.swift in Sources */,
+				1FE3A84D0CA16EE093CF581C /* SampleShelf.swift in Sources */,
+				0ACE5A2BB3B8A2EADB45D360 /* ShelfStore.swift in Sources */,
+				FF1170BBA6CDF332343073F3 /* HandoffRouter.swift in Sources */,
+				0ECA15D5A8C0DEAD3D818B50 /* BridgePayload.swift in Sources */,
+				6F901AD418F46D7C04C10C34 /* BridgeDispatcher.swift in Sources */,
+				568E9F5053CA5C0F35C2525D /* BridgeLogEntry.swift in Sources */,
+				1BF95387D928EBF218F2108D /* MCPToolCatalog.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F001BC2AF9EB5498B3360756 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F115AF690239BFBFCB7B4DE6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0ADEE088958E2AB2D38C4B2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		018D2CC0DADEBBC8706CE915 /* Copy Web assets */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Web assets";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "sh \"${SRCROOT}/scripts/copy_web_resources.sh\"\n";
+		};
+		2BD6B9B82414E6AB1198F133 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29C7B681C8D62CBAC94D51C0 /* PocketShelf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "PocketShelf" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+				018D2CC0DADEBBC8706CE915 /* Copy Web assets */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PocketShelf;
+			productName = PocketShelf;
+			productReference = 89B0882076F7A671D0B8842A /* PocketShelf.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7EC8F98B7A265120217712DE /* PocketShelfTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2BE3DDC22BFECC3C59645DA /* Build configuration list for PBXNativeTarget "PocketShelfTests" */;
+			buildPhases = (
+				B6F43314D0693B2B792DAE17 /* Sources */,
+				F115AF690239BFBFCB7B4DE6 /* Frameworks */,
+				2BD6B9B82414E6AB1198F133 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PocketShelfTests;
+			productName = PocketShelfTests;
+			productReference = E30D65D56283BC560828B65A /* PocketShelfTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E3EBCBBFB33611052F1F254E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		45A51FDE45C8C9313F9CC216 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		754064D2901B6752E802BA06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PocketShelf/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.pocketshelf.PocketShelf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		831F0B0E7AD0243B76867D45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PocketShelf/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.pocketshelf.PocketShelf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AAC481A5D9FF5736BACF4060 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.pocketshelf.PocketShelfTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C8D1750B636EF2A6AE91BF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.pocketshelf.PocketShelfTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "PocketShelf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3EBCBBFB33611052F1F254E /* Debug */,
+				45A51FDE45C8C9313F9CC216 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "PocketShelf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				754064D2901B6752E802BA06 /* Debug */,
+				831F0B0E7AD0243B76867D45 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D2BE3DDC22BFECC3C59645DA /* Build configuration list for PBXNativeTarget "PocketShelfTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAC481A5D9FF5736BACF4060 /* Debug */,
+				1C8D1750B636EF2A6AE91BF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "PocketShelf" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DF891E785808226D241F246E;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				29C7B681C8D62CBAC94D51C0 /* PocketShelf */,
+				7EC8F98B7A265120217712DE /* PocketShelfTests */,
+			);
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

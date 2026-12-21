@@ -1,0 +1,15 @@
+{
+  "name": "pocketshelf-web",
+  "private": true,
+  "type": "module",
+  "description": "AI Connect Web Components page embedded by the PocketShelf iOS app.",
+  "scripts": {
+    "vendor": "node scripts/copy-vendor.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "npx --yes serve -p 4173 ."
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect": "0.1.26",
+    "@tensorpass/aiconnect-elements": "0.1.26"
+  }
+}

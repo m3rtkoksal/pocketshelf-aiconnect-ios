@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-aic-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>PocketShelf · AI Connect</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <!--
+      Real Web Components bundle from @tensorpass/aiconnect-elements 0.1.26.
+      Add data-site-key="tpk_..." after creating a key with:
+      npx @tensorpass/aiconnect site-key 127.0.0.1
+      The key works on http://127.0.0.1 at any port.
+    -->
+    <script src="./vendor/aiconnect-elements.js" defer></script>
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Ask the shelf</h1>
+      <p>
+        This page embeds <code>&lt;aiconnect-chat&gt;</code> and serves PocketShelf through the element's
+        <code>tools</code> property. Inside the iOS app those tools run on native state.
+      </p>
+      <p id="bridge-status">Tools load from the native bridge when this page runs in PocketShelf.</p>
+      <section class="handoff">
+        <h2>iOS handoff links from AI Connect</h2>
+        <p>
+          These addresses match <code>safariLink</code> and <code>walletAppLink</code> in
+          <code>packages/core/src/walletRoute.ts</code>. WKWebView cannot follow them; the native
+          HandoffRouter intercepts the tap.
+        </p>
+        <div class="handoff-links">
+          <a id="handoff-safari" href="x-safari-http://127.0.0.1/">Open in Safari</a>
+          <a id="handoff-app" href="https://tensorpass.app/open">Open in AI Wallet</a>
+          <a id="handoff-wallet" href="https://tensorpass.app/wallet">Install AI Wallet</a>
+        </div>
+      </section>
+      <aiconnect-chat
+        variant="inline"
+        heading="PocketShelf assistant"
+        credit
+        free-answers="false"
+        system="You help with the PocketShelf reading list. Use the tools to list, search, add, and update items before you answer. Do not invent items that the tools did not return."
+        suggestions='["What is still unread?", "Find notes about iOS", "Add a note about today&apos;s reading"]'
+        tool-labels='{"list_items":"Listing the shelf","search_items":"Searching the shelf","get_item":"Reading an item","add_item":"Saving to the shelf","set_read_status":"Updating read status","add_highlight":"Saving a highlight"}'
+      ></aiconnect-chat>
+    </main>
+  </body>
+</html>
